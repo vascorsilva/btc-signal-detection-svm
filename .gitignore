@@ -1,0 +1,14 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / outputs (keep repo clean; can revisit later)
+*.pdf
